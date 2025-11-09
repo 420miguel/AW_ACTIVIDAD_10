@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertidor de Divisas</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f3f3f3;
+            text-align: center;
+        }
+
+        .contenedor {
+            margin: 40px auto;
+            background: white;
+            width: 350px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        select,
+        input {
+            margin: 10px;
+            padding: 8px;
+            width: 80%;
+            border-radius: 6px;
+            border: 1px solid #aaa;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            background: #007bff;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        #resultado {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <h2> Convertidor de Divisas</h2>
+
+        <input type="number" id="cantidad" placeholder="Cantidad a convertir">
+        <br>
+        <select id="monedaOrigen">
+            <option value="MXN">🇲🇽 Peso Mexicano</option>
+            <option value="USD">🇺🇸 Dólar</option>
+            <option value="EUR">🇪🇺 Euro</option>
+            <option value="JPY">🇯🇵 Yen Japonés</option>
+        </select>
+
+        <select id="monedaDestino">
+            <option value="USD">🇺🇸 Dólar</option>
+            <option value="MXN">🇲🇽 Peso Mexicano</option>
+            <option value="EUR">🇪🇺 Euro</option>
+            <option value="JPY">🇯🇵 Yen Japonés</option>
+        </select>
+        <br>
+
+        <button id="btnConvertir">Convertir</button>
+        <button><a href="index.html">Regresar</a></button>
+        <div id="resultado"></div>
+    </div>
+
+    <script src="JS/divisas.js">
+        
+    </script>
+
+</body>
+
+</html>
